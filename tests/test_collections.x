@@ -36,7 +36,7 @@ fn test_tensor_type_acceptance() -> none:
   title: test_tensor_type_acceptance
   summary: Verifies shaped tensors can flow into runtime-shaped parameters.
   ```
-  var ids: tensor[i32, 3] = [1, 2, 3]
+  ids: var :: tensor[i32, 3] = [1, 2, 3]
   accept_i32_tensor(ids)
   assert ids[2] == 3
 
@@ -45,11 +45,11 @@ fn test_dataframe_and_series_type_acceptance() -> none:
   title: test_dataframe_and_series_type_acceptance
   summary: Verifies runtime-schema DataFrame and typed Series support.
   ```
-  var rows: dataframe[id: i32, score: f64] = dataframe({
+  rows: var :: dataframe[id: i32, score: f64] = dataframe({
     id: [1, 2, 3],
     score: [0.5, 0.8, 1.0],
   })
-  var scores: series[f64] = rows.score
+  scores: var :: series[f64] = rows.score
   accept_f64_series(scores)
   assert dataframe_rows(rows) == 3
   assert dataframe_cols(rows) == 2
