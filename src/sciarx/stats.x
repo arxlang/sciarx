@@ -28,7 +28,7 @@ fn variance(a: F, b: F) -> F:
     title: variance
     summary: Returns the population variance of two floating-point values.
     ```
-    var center: F = mean(a, b)
-    var left: F = a - center
-    var right: F = b - center
+    center: var :: F = mean(a, b)
+    left: var :: F = a - center
+    right: var :: F = b - center
     return ((left * left) + (right * right)) / 2.0

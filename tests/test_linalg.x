@@ -22,7 +22,7 @@ fn test_linalg_runtime_tensor_acceptance() -> none:
   title: test_linalg_runtime_tensor_acceptance
   summary: Verifies runtime-shaped tensor entry points for future vector and matrix APIs.
   ```
-  var values: tensor[f64, 4] = [1.0, 2.0, 3.0, 4.0]
+  values: var :: tensor[f64, 4] = [1.0, 2.0, 3.0, 4.0]
   linalg.accept_vector(values)
   linalg.accept_matrix(values)
   assert values[0] == 1.0

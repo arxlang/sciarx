@@ -24,8 +24,8 @@ fn test_math_type_alias_builtins() -> none:
   title: test_math_type_alias_builtins
   summary: Verifies type aliases, isinstance, and cast support.
   ```
-  var value: i64 = cast(5, i64)
-  var ok: bool = isinstance(value, TestNumber)
-  var narrowed: i32 = cast(value, i32)
+  value: var :: i64 = cast(5, i64)
+  ok: var :: bool = isinstance(value, TestNumber)
+  narrowed: var :: i32 = cast(value, i32)
   assert ok == true
   assert narrowed == 5

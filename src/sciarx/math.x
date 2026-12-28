@@ -47,7 +47,7 @@ fn sign(value: T) -> i32:
   title: sign
   summary: Returns -1, 0, or 1 for one scalar value.
   ```
-  var zero: T = cast(0, T)
+  zero: var :: T = cast(0, T)
   if value < zero:
     return 0 - 1
   else:
@@ -62,7 +62,7 @@ fn abs(value: T) -> T:
   title: abs
   summary: Returns the absolute value of one numeric scalar.
   ```
-  var zero: T = cast(0, T)
+  zero: var :: T = cast(0, T)
   if value < zero:
     return zero - value
   else:

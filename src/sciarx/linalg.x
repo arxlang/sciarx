@@ -36,7 +36,7 @@ fn solve_first(top_left: F, top_right: F, bottom_left: F, bottom_right: F, rhs_t
   title: solve_first
   summary: Returns the first component of a small dense linear solve kernel.
   ```
-  var det: F = determinant(top_left, top_right, bottom_left, bottom_right)
+  det: var :: F = determinant(top_left, top_right, bottom_left, bottom_right)
   return ((rhs_top * bottom_right) - (top_right * rhs_bottom)) / det
 
 @<F: Float>
@@ -45,7 +45,7 @@ fn solve_second(top_left: F, top_right: F, bottom_left: F, bottom_right: F, rhs_
   title: solve_second
   summary: Returns the second component of a small dense linear solve kernel.
   ```
-  var det: F = determinant(top_left, top_right, bottom_left, bottom_right)
+  det: var :: F = determinant(top_left, top_right, bottom_left, bottom_right)
   return ((top_left * rhs_bottom) - (rhs_top * bottom_left)) / det
 
 @<F: Float>
